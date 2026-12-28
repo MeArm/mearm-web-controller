@@ -8,7 +8,7 @@ This project bypasses the need for local desktop software installations (like Py
 
 <img width="567" height="587" alt="WebController" src="https://github.com/user-attachments/assets/c32171d7-9b01-46ca-bfcc-d09ed9e131f7" />
 
-👉 **[Launch Live Web Controller](https://mearm.github.io/mearm-controller/)**
+👉 **[Launch Live Web Controller](https://mearm.github.io/mearm-controller](https://mearm.github.io/mearm-web-controller/)**
 
 ---
 
